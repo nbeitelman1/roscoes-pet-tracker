@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --font-serif: "Newsreader", Georgia, serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #FDF8F1;
+  --surface: #FFFFFF;
+  --surface-warm: #FFF9F0;
+  --text: #2B2118;
+  --dim: #8A7A68;
+  --border: #EDE3D3;
+  --accent: #C05321;
+  --accent-soft: #FDF0E6;
+  --sage: #5F7A4E;
+  --sage-soft: #EEF3E8;
+  --amber: #9A6B1A;
+  --amber-soft: #FDF3D7;
+  --red: #B42318;
+  --red-soft: #FDECEA;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-warm);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #1C1611;
+    --surface: #2A211A;
+    --surface-warm: #2A211A;
+    --text: #F5EDE3;
+    --dim: #B8A893;
+    --border: #3D3226;
+    --accent: #E07B45;
+    --accent-soft: #3A2518;
+    --sage: #8FB573;
+    --sage-soft: #24301E;
+    --amber: #D9A441;
+    --amber-soft: #332A12;
+    --red: #F08080;
+    --red-soft: #3A1A18;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body { font-family: system-ui, -apple-system, sans-serif; }
+}
+
+.font-display { font-family: var(--font-serif); }

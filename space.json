@@ -1,0 +1,8 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 28,
+  "entry": "client/dist/index.html",
+  "name": "Roscoe's Pet Tracker",
+  "slug": "roscoe-s-pet-tracker",
+  "managedCronJobs": []
+}
